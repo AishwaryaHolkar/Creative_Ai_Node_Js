@@ -1,0 +1,1 @@
+export { generateSuggestions } from "./suggestion.service.js";

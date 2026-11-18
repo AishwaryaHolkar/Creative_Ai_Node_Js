@@ -1,0 +1,46 @@
+{
+  "id": "payment",
+  "name": "Payment Gateway",
+  "description": "Accept online payments.",
+  "category": "payments",
+  "status": "supported",
+  "implementations": [
+    {
+      "id": "razorpay",
+      "provider": "razorpay",
+      "type": "platform_adapter",
+      "description": "Existing Razorpay implementation in TanStack starter.",
+      "source": {
+        "location": "starter",
+        "resources": [
+          "src/server/services/razorpay.server.ts",
+          "src/server/services/RAZORPAY.md"
+        ]
+      },
+      "preview": {
+        "mode": "test",
+        "enabled": true
+      },
+      "production": {
+        "mode": "live",
+        "credentials_required": true
+      },
+      "credentials": [
+        {
+          "key": "RAZORPAY_KEY_ID",
+          "purpose": "Razorpay public API key",
+          "required": true,
+          "sensitive": false
+        },
+        {
+          "key": "RAZORPAY_KEY_SECRET",
+          "purpose": "Razorpay secret key",
+          "required": true,
+          "sensitive": true
+        }
+      ],
+      "dependencies": [],
+      "documentation": []
+    }
+  ]
+}

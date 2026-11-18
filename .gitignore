@@ -1,0 +1,14 @@
+node_modules
+public
+firebase-service-account.json
+
+services/ai_code/output
+
+output
+
+
+tmp
+
+firebase-service-account.json
+**/firebase-service-account.json
+config.bat
