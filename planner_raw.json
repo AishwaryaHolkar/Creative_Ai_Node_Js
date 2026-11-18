@@ -1,0 +1,337 @@
+{
+  "project_title": "Chairtime",
+  "project_description": "Chairtime is an appointment-booking experience for people who want to choose a barber and grooming service before committing to a visit. It turns that choice into a clear, paid booking, with appointment confirmation grounded in verified payment rather than an unconfirmed request.",
+  "project_archetype": "commerce",
+  "domain": "barber_shop_booking",
+  "target_audience": "Customers seeking a haircut or beard trim who want to choose a barber and book an available appointment online.",
+  "layout": "standard",
+  "global_requirements": [
+    "Composition & Presentation: Barber-led editorial framing",
+    "Visual Language: Tactile grooming-shop materiality",
+    "Motion & Atmosphere: Rhythmic clipper-like transitions",
+    "Interaction Character: Decisive appointment choreography",
+    "Environmental Expression: Lived-in shop-floor ambience"
+  ],
+  "pages": [
+    {
+      "page_name": "HomePage",
+      "route": "/",
+      "primary_roles": [],
+      "description": "Introduce Chairtime's barber-shop booking experience, help visitors explore the barbers and grooming services, and move them toward choosing an appointment.",
+      "layout": null,
+      "navigation_style": "auto",
+      "protected": false,
+      "show_in_navigation": true,
+      "sections": [
+        {
+          "name": "Opening Statement",
+          "purpose": "Help first-time visitors understand that Chairtime connects a personal grooming choice—who they want to see and what service they want—with an appointment they can book. Establish the shop's craft-led, direct personality before visitors begin evaluating barbers or services.",
+          "is_hero": true,
+          "section_requirements": [],
+          "composition": {
+            "structure": "Asymmetric Bleed: a shop-floor photograph, cropped tight on the working area of a chair and mirror, runs past the right and top edges of the section, while the display statement and the primary booking action stay on the default surface inside the page margin. The offset rule underlines the statement and ties the written pairing of barber and service to the photograph without overlapping it.",
+            "communication_behavior": "Immediate Understanding: the statement names the pairing of barber and service in one declarative line, so the link to a bookable appointment reads in the first glance. No secondary claims compete with it.",
+            "visual_hierarchy": "Environmental Attention: the bled photograph registers first as place and personality, and the display statement resolves the idea within the same glance. The booking action sits one step behind the statement, and the navigation recedes.",
+            "image_participation": "Atmosphere: one authentic, unpolished shop-floor image establishes the independent, craft-led character before any barber or service appears. It stays unposed, with no faces required and no text over it.",
+            "interaction_behavior": "Passive Observation with one decisive response: on hover or focus the primary action's offset rule extends and settles in a quick, staccato step. The photograph and statement stay still.",
+            "rejected_expected": "Rejected — a centered headline over a full-bleed dark photograph with a stacked call to action. It merges message and environment into one slab, hides the barber-plus-service pairing, and reads as the storefront caricature the product avoids.",
+            "avoid": [
+              "Barber-pole, clipper, or badge motifs as identity shorthand",
+              "Text laid over the photograph",
+              "Invented claims about the shop, its history, or its staff",
+              "Stat chips or feature lists beside the statement"
+            ]
+          }
+        },
+        {
+          "name": "Shop Ritual",
+          "purpose": "Shift visitors from considering a transaction to anticipating a focused grooming visit. Frame the haircut and beard-trimming experience as personal choices made in the context of a barber shop, without relying on unsupported claims about the shop or its staff.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Quiet Narrative: one display-serif statement sits off-center against generous open surface, with haircut and beard trimming set as two short declarative lines beneath it, each indented off the offset rule. The section holds a single idea and carries no containers or secondary modules.",
+            "communication_behavior": "Reflection: restraint slows the read after the hero's imagery, so the two choices land as personal decisions before service names arrive. Sentences stay specific and make no claims about the shop.",
+            "visual_hierarchy": "Negative Space Guidance: the surrounding open surface isolates the statement and pulls the eye down the two lines in reading order. Nothing else competes for the first glance.",
+            "image_participation": "Intentional Absence: the hero has already established the shop environment, and a second photograph would repeat it. Typography and surface carry this pause.",
+            "interaction_behavior": "Passive Observation: on first entry the lines settle one after another in a short staccato rhythm, once, then stay still. Nothing responds to hover.",
+            "rejected_expected": "Rejected — a centered intro paragraph above an icon trio of benefits. It restates a transaction, invites unsupported claims, and breaks the reflective turn the page needs between hero and menu.",
+            "avoid": [
+              "Icon rows or benefit lists",
+              "Claims about craftsmanship, experience, or staff expertise",
+              "A second shop photograph repeating the hero",
+              "Filling the open surface with decorative texture"
+            ]
+          }
+        },
+        {
+          "name": "Service Menu",
+          "purpose": "Help visitors distinguish the available haircut and beard-trimming service types so they can identify what they want before choosing an appointment. Keep service selection clear without implying unprovided prices or service details.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Indexed Ledger: each service type is a numbered entry separated by hairline rules, with the name and a short descriptor in a fixed column beside an image. Entries are equal in footprint, and the index numbering in mono type is the single editorial lever. The introduction sits to one side of the ledger, and consistent image cropping across entries makes the set read as one family.",
+            "communication_behavior": "Recognition: the fixed name column and the paired image let visitors identify their service on sight and move on. Where no price or detail was provided, the entry carries none.",
+            "visual_hierarchy": "Balanced Attention: the introduction is the entry point, and attention then travels entry by entry in index order. No entry leads and no entry is a recommendation.",
+            "image_participation": "Recognition: each service type has its own image that shows what the service is, so haircut and beard trimming are told apart by sight rather than by interchangeable icons. Crop and tone stay consistent across the set.",
+            "interaction_behavior": "Inspection on hover or focus: the entry's hairline extends as the offset rule and a quiet link into appointment choice surfaces in the entry's own column. Entry dimensions and neighboring entries stay unchanged, and the response lands quickly.",
+            "rejected_expected": "Rejected — a row of icon-topped service cards with price tags. It makes the types interchangeable, implies prices that do not exist, and ignores the editorial voice the shop language sets.",
+            "avoid": [
+              "Price, duration, or detail text that was not provided",
+              "Generic scissor or razor pictograms",
+              "Differing entry sizes or featured treatment on any service",
+              "Card containers around each entry"
+            ]
+          }
+        },
+        {
+          "name": "Barber Lineup Preview",
+          "purpose": "Give visitors an early way to explore the barber roster and decide whom they may want to book. Connect barber discovery to the appointment journey without inventing individual barber credentials, specialties, or biographies.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Offset Rhythm: every barber portrait holds the same footprint while alternate portraits sit at shifted vertical positions, so the row forms a gentle wave rather than a straight line. The section introduction occupies the gap the offset opens, and mono captions set apart from each barber's name are the single typographic lever.",
+            "communication_behavior": "Guided Exploration: the alternating offsets lead the eye from portrait to portrait without ranking anyone. Each portrait is read as a person first and as a booking path second.",
+            "visual_hierarchy": "Negative Space Guidance: the gaps the offsets open carry the reading path, starting at the introduction placed in the gap. No barber leads, and the roster reads as a balanced set.",
+            "image_participation": "Recognition: each barber appears in an authentic portrait with consistent cropping, so visitors can recognize and distinguish the people they may book. No credential or specialty overlays.",
+            "interaction_behavior": "Progressive Reveal on hover or focus: the caption gains a quiet cue into appointment choice, and the portrait's tone settles. Portrait size and position stay fixed so the wave does not shift.",
+            "rejected_expected": "Rejected — an evenly spaced row of identical profile cards with a button each. It reads as a staff directory, flattens the barber-led character, and pushes visitors toward a transaction before they have looked at the people.",
+            "avoid": [
+              "Invented specialties, ratings, experience, or biographies",
+              "Any portrait enlarged, highlighted, or ranked above the others",
+              "Card frames or button rows under every portrait",
+              "Over-retouched portraits that erase individuality"
+            ]
+          }
+        },
+        {
+          "name": "Booking Assurance Band",
+          "purpose": "Reduce uncertainty about when a booking becomes real by clarifying that an appointment is confirmed only after its payment has been successfully verified. Let visitors carry that understanding into the booking flow.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Sequential: a full-width tonal band on the inverse plane states two moments in order, payment verified and then appointment confirmed. A single offset rule runs through both and ends in its squared terminal only at the confirmed moment. A single action into booking closes the band.",
+            "communication_behavior": "Single-Claim Focus: the band commits to one claim, that confirmation follows verified payment, and every element reinforces that order. It adds no new reassurances or claims.",
+            "visual_hierarchy": "Sequential Attention Shift: attention starts on the verified-payment moment, travels along the rule to the confirmed moment, and then to the booking action. The band's surrounding space stays empty so the sequence carries the claim.",
+            "image_participation": "Intentional Absence: payment verification has no honest photograph, and imagery would dilute the single claim. Typography and the rule carry it.",
+            "interaction_behavior": "Passive Observation: when the band enters view, the rule draws once in a single decisive stroke and seats its squared terminal at the confirmed moment. The booking action responds quickly on hover or focus. Nothing else moves.",
+            "rejected_expected": "Retained — a full-width tonal band with one declarative claim and a closing action is already the strongest form for a pre-booking reassurance. The rule, which links the verified-payment and confirmed moments in order, and the inverse plane lift it into the clear closing beat of the page.",
+            "avoid": [
+              "Lock, shield, or trust-badge graphics",
+              "Wording that lets an unpaid request read as confirmed",
+              "Additional reassurance bullets or statistics",
+              "Pulling the booking fee into this band, which belongs to the booking page"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page_name": "AppointmentBookingPage",
+      "route": "/book",
+      "primary_roles": [],
+      "description": "Let visitors choose a barber, service, date, and available time, then proceed to customer authentication and payment to place the booking. Keep the selection accessible to guests until they commit; authentication is required before booking creation.",
+      "layout": null,
+      "navigation_style": "auto",
+      "protected": false,
+      "show_in_navigation": true,
+      "sections": [
+        {
+          "name": "Appointment Selection",
+          "purpose": "Enable visitors to bring together their chosen barber, haircut or beard-trimming service, and an available date and time. Before the customer commits, clearly communicate the fixed ₹100 booking fee and that confirmation follows successful payment verification; retain the selection through the required sign-in step.",
+          "composition": {
+            "structure": "Sequential: barber, service, date, and available time unfold in that order, with the active choice open and each completed choice collapsing into a single line. A persistent booking record sits beside the choices as a quiet rail, accumulating them and carrying the fixed ₹100 fee, the confirmation-after-verified-payment line, and the commit action together in one place. The record's squared-terminal rule stays open until every choice is made.",
+            "communication_behavior": "Decision Support: each completed choice prepares the next, and the record makes the remaining step obvious. The fee and its condition sit beside the commit action, so the commitment is read before it is made.",
+            "visual_hierarchy": "Sequential Attention Shift: attention follows the active choice, completed choices recede into the record, and the fee and commit action gain weight as the last choice is made. The record stays continuously visible.",
+            "image_participation": "Recognition: barbers are shown by small portraits in the barber choice so visitors recognize who they are booking. Services, dates, and times carry no imagery, so clarity and availability stay readable.",
+            "interaction_behavior": "Workflow Progression with decisive choreography: selecting an option snaps it into the record in a quick, staccato step and opens the next choice. Unavailable times show a labelled unavailable state, completed choices stay editable by selecting them again, and earlier choices never reset. Committing as a guest passes to sign-in, and the record is retained and shown as kept on return.",
+            "rejected_expected": "Rejected — a single form of stacked fields with the fee in fine print near the submit button. It hides order, buries the commitment, and gives no visible record of what is being committed to.",
+            "avoid": [
+              "Fee or verification wording as a footnote or tooltip",
+              "Any state that makes an uncommitted choice look confirmed",
+              "Resetting choices when a guest is sent to sign-in",
+              "Decorative imagery in the service, date, or time choices"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page_name": "MyAppointmentsPage",
+      "route": "/my-appointments",
+      "primary_roles": [
+        "customer"
+      ],
+      "description": "Give authenticated customers a dependable place to see the result of a recent booking, check its current status, and revisit their booking history.",
+      "layout": null,
+      "navigation_style": "auto",
+      "protected": true,
+      "show_in_navigation": true,
+      "sections": [
+        {
+          "name": "Appointment Confirmation",
+          "purpose": "Show the customer the outcome and current status of a successfully paid booking, connecting the appointment details to clear confirmation that payment was verified. Do not present an appointment as confirmed while its payment remains unverified.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Artifact-first: the appointment record is the section's main argument, held as one tactile plane carrying the barber, service, date and time, and the payment reference in mono type. Its status line sits at the head of the record. The offset rule runs the full length of the record and closes in a squared terminal only when payment is verified; otherwise it stays open and the record is labelled as awaiting verification.",
+            "communication_behavior": "Evidence Building: the details and payment reference accumulate beneath the status, so the verified state is backed by the record's own particulars and not by assertion.",
+            "visual_hierarchy": "Singular Attention: the record takes the whole first glance, and within it the status line reads first, then the schedule, then the reference. The surrounding surface stays open and empty.",
+            "image_participation": "Recognition: a small inset portrait of the chosen barber anchors the record to a person. No other imagery is used, so the record stays the evidence.",
+            "interaction_behavior": "Passive Observation: when the record loads in a verified state, the rule draws once and seats its squared terminal. An unverified record has no such motion. The record offers no commit actions.",
+            "rejected_expected": "Rejected — a centered success message with a check icon and a summary list beneath. It makes verified and pending states look alike, and it reads as a receipt rather than a booking record.",
+            "avoid": [
+              "A confirmed-style treatment for any unverified booking",
+              "Celebratory graphics or checkmark badges as the main signal",
+              "Relying on color alone for status",
+              "Showing another customer's records"
+            ]
+          }
+        },
+        {
+          "name": "Booking History",
+          "purpose": "Help customers review their own previous and upcoming bookings and understand each appointment's recorded status. Keep the history limited to the signed-in customer's records.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Catalog: every booking is one aligned row with barber, service, schedule in mono, and a status label with a symbol, set in the same position in each row. Hairline dividers are the rhythm lever. Upcoming and previous bookings are separated by a breathing gap, and a tonal band behind the upcoming group is the framing decision. The introduction sits beside the list.",
+            "communication_behavior": "Comparison Support: the fixed positions of schedule and status let customers scan across records and spot differences in status at a glance.",
+            "visual_hierarchy": "Balanced Attention: the introduction and the upcoming group open the reading, then attention moves down the rows. No row leads, and the status labels carry state through text and symbol.",
+            "image_participation": "Intentional Absence: the records are administrative, and portraits per row would slow scanning and repeat the confirmation record above.",
+            "interaction_behavior": "Passive Observation: rows only acknowledge hover or focus with a tonal shift and a hairline change in the offset rule, with no size change. All information is visible at rest.",
+            "rejected_expected": "Retained — an aligned list of records is the strongest form for scanning status over time. The upcoming and previous groups, the hairline dividers, and the symbol-plus-label status lift it above a plain table.",
+            "avoid": [
+              "Color-only status",
+              "Any record that is not the signed-in customer's own",
+              "Per-row imagery or heavy card frames",
+              "A pending record styled like a confirmed one"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page_name": "LoginPage",
+      "route": "/login",
+      "primary_roles": [],
+      "description": "Let customers authenticate or register when they are ready to book, then return them to their in-progress appointment selection. Provide administrators with a secure login entry to their restricted work areas.",
+      "layout": "minimal",
+      "protected": false,
+      "show_in_navigation": false,
+      "sections": [
+        {
+          "name": "Account Access",
+          "purpose": "Enable customer sign-in or registration at the point an appointment requires an account, while allowing existing administrators to authenticate without exposing administrator registration to the public. Preserve the intended destination after successful authentication.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Focused: one access plane holds customer sign-in and registration, placed off-center with open surface beside it. A short margin note in the open space carries the continuity cue that the appointment selection is kept. The administrator entry is separated below a hairline as a quieter, labelled path with no registration option.",
+            "communication_behavior": "Immediate Understanding: the single task is named at the top of the plane, and the margin note answers why an account is required before booking. The administrator path is identifiable without being explained.",
+            "visual_hierarchy": "Supporting Attention: the customer access plane leads and the continuity note supports it, while the administrator entry stays continuously available but quiet. The open surface keeps all three apart.",
+            "image_participation": "Intentional Absence: the minimal layout and the single task benefit from no imagery, and a photograph would compete with the form.",
+            "interaction_behavior": "Workflow Progression: switching between sign-in and registration swaps the plane's content in place, without moving the surrounding composition. A failed attempt keeps entered values and states the error beside the field. After success the visitor is returned in a quick, decisive step to the intended destination.",
+            "rejected_expected": "Retained — one contained access form is the strongest expression of a single task. Off-center placement, the continuity note, and the quietly separated administrator path lift it above a generic centered card.",
+            "avoid": [
+              "Any hint of administrator registration",
+              "Decorative imagery or side panels of marketing copy",
+              "Losing the retained selection or destination across sign-in",
+              "Giving the administrator entry the same weight as customer access"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page_name": "AdminBookingsPage",
+      "route": "/admin/bookings",
+      "primary_roles": [
+        "admin"
+      ],
+      "description": "Enable administrators to review all appointments and manage their booking statuses while preserving the distinction between payment-pending and payment-verified appointments.",
+      "layout": "workspace",
+      "navigation_style": "shell",
+      "protected": true,
+      "show_in_navigation": true,
+      "sections": [
+        {
+          "name": "Booking Management",
+          "purpose": "Let administrators review all booking records, understand each appointment's service, barber, schedule, payment outcome, and status, and carry out permitted booking-management actions. Ensure appointment status reflects verified payment and valid status changes.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Clustered: booking records are grouped by payment outcome, with payment-pending and payment-verified held in separate clusters divided by a clear gap and a labelled cluster header. Within each cluster rows are aligned, with service, barber, schedule in mono, status, and permitted actions at fixed positions. The offset rule's squared terminal marks verified-payment rows and is absent on pending ones.",
+            "communication_behavior": "Immediate Understanding: the cluster a record sits in answers the payment question before any column is read, and the status column then answers where it stands in the workflow.",
+            "visual_hierarchy": "Content-first Attention: payment outcome and status lead through position, labels with symbols, and the cluster headers, while service and barber read as supporting descriptors. Row actions stay quiet until a row is attended.",
+            "image_participation": "Intentional Absence: the work is scanning and acting on records, and imagery would only slow it.",
+            "interaction_behavior": "Filtering & Refinement with Confirmation: administrators narrow records by status or date within the clusters. A status action offers only valid transitions, and choosing one opens an inline confirmation on the same row, which then resolves in a quick, decisive step. Rows keep their positions during the change.",
+            "rejected_expected": "Rejected — one undifferentiated data table where every column carries equal weight. It buries the pending-versus-verified distinction the work depends on and gives actions the same weight as information.",
+            "avoid": [
+              "Mixing pending and verified records in one run",
+              "Offering status actions that are not valid for a record",
+              "Color-only status or payment markers",
+              "Decorative summaries that crowd the records"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "page_name": "AdminUsersPage",
+      "route": "/admin/users",
+      "primary_roles": [
+        "admin"
+      ],
+      "description": "Give administrators a separate destination to view the registered user list without mixing account records into the appointment-management workflow.",
+      "layout": "workspace",
+      "navigation_style": "shell",
+      "protected": true,
+      "show_in_navigation": true,
+      "sections": [
+        {
+          "name": "Registered User Directory",
+          "purpose": "Allow administrators to review the registered user list and the basic account information needed to identify customers. Keep authentication secrets and other sensitive credentials inaccessible.",
+          "section_requirements": [],
+          "composition": {
+            "structure": "Indexed Ledger: each registered user is a numbered entry separated by hairline rules, with identifying account information in fixed typographic columns and no imagery. Index numbering in mono is the single typographic lever. The introduction is placed beside the ledger, and the columns stop at identifying information only.",
+            "communication_behavior": "Immediate Understanding: fixed columns let administrators identify a customer by reading across a row. Each entry says plainly what it is, with no hint of fields that are withheld.",
+            "visual_hierarchy": "Balanced Attention: attention starts at the introduction and moves down the numbered entries evenly. No user is emphasized, and the fixed columns carry the scan.",
+            "image_participation": "Intentional Absence: avatars or portraits would add nothing to identification and would suggest profile data beyond what this directory shows.",
+            "interaction_behavior": "Filtering & Refinement: a find-a-user control narrows the ledger as the administrator types, and the numbering stays continuous within the narrowed set. Rows acknowledge hover or focus with a tonal shift only, and no action alters an account.",
+            "rejected_expected": "Retained — a plain scannable list is the right expression for an identification directory. Index numbering, hairline rules, and fixed columns give it order without adding interface, and keep it distinct from the booking workspace.",
+            "avoid": [
+              "Any field, placeholder, or masked value suggesting credentials",
+              "Account-editing actions in the directory",
+              "Avatars or decorative profile imagery",
+              "Reusing the booking page's payment-cluster treatment"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "shared_components": [
+    "Navbar",
+    "Footer",
+    "AdminSidebar",
+    "AdminHeader"
+  ],
+  "navigation_composition": {
+    "Navbar": {
+      "presence_behavior": "Fixed at the top and open to the page surface at rest, so the hero's opening composition leads. After a short scroll it settles onto a solid default surface with a hairline lower edge. On the minimal-layout sign-in page it reduces to the wordmark alone.",
+      "visual_weight": "Quiet and receding, with no competition with the hero or booking drama. The one accent-weight element is the booking action at its end.",
+      "structure": "Anchored: the wordmark holds the stable left position, destinations sit as a single quiet line, and the booking action closes the right edge. The offset rule with its squared terminal marks the current route, and the same cue is the navbar's only appearance of the signature.",
+      "avoid": [
+        "A heavy dark bar competing with the hero photograph",
+        "Barber-pole or clipper iconography in the wordmark area",
+        "Multiple accent-weight actions",
+        "Showing the protected destination to signed-out visitors as if it were available"
+      ]
+    },
+    "Footer": {
+      "presence_behavior": "Static at the end of the page, arriving as a deliberate pull-back after the booking assurance. It remains in one place and does not follow scrolling.",
+      "visual_weight": "Real presence on the inverse plane: it closes the experience with the care of a section, not a strip of links.",
+      "structure": "Quiet Narrative: a short display-serif sign-off leads the plane, set off-center against open surface, with the offset rule and its squared terminal beneath it as the page's last mark. Destination links follow as a single line in mono type, with a booking route as the final entry.",
+      "avoid": [
+        "A flat multi-column link list",
+        "Invented contact details, hours, or social links",
+        "Barber-pole stripes or badge graphics",
+        "A second large booking pitch repeating the assurance band"
+      ]
+    },
+    "AdminSidebar": {
+      "presence_behavior": "Always present at the left edge throughout the workspace. On narrow viewports it folds to a compact set of destinations that opens on demand and closes after navigation.",
+      "visual_weight": "Receding: a tonal plane slightly distinct from the work surface, so the workspace content leads. Active state uses weight and the squared-terminal rule, never a loud fill.",
+      "structure": "Context Rail: a narrow persistent rail lists the two work areas, bookings and users, as separate destinations with the current one marked by the offset rule. Nothing else shares the rail, which preserves the separation of appointments from account records.",
+      "avoid": [
+        "Extra destinations, counters, or promotional bl

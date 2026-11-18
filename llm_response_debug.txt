@@ -1,0 +1,218 @@
+
+Here is an example of how you can implement the UI screens in Flutter, following the rules you provided:
+
+=== FILE: lib/main.dart ===
+```dart
+import 'package:flutter/material.dart';
+import 'package:flutter_app/screens/home_screen.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter App',
+      home: HomeScreen(),
+    );
+  }
+}
+```
+=== FILE: lib/screens/home_screen.dart ===
+```dart
+import 'package:flutter/material.dart';
+import 'package:flutter_app/screens/feature_list_screen.dart';
+import 'package:flutter_app/screens/user_authentication_screen.dart';
+import 'package:flutter_app/screens/property_listings_screen.dart';
+import 'package:flutter_app/screens/booking_system_screen.dart';
+
+class HomeScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Home Screen'),
+      ),
+      body: Column(
+        children: [
+          ListTile(
+            leading: Icon(Icons.add),
+            title: Text('Add Property'),
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(builder: (context) => PropertyListingsScreen()));
+            },
+          ),
+          ListTile(
+            leading: Icon(Icons.bookmark),
+            title: Text('Booking System'),
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(builder: (context) => BookingSystemScreen()));
+            },
+          ),
+          ListTile(
+            leading: Icon(Icons.person),
+            title: Text('User Authentication'),
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(builder: (context) => UserAuthenticationScreen()));
+            },
+          ),
+        ],
+      ),
+    );
+  }
+}
+```
+=== FILE: lib/screens/feature_list_screen.dart ===
+```dart
+import 'package:flutter/material.dart';
+
+class FeatureListScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Feature List'),
+      ),
+      body: Column(
+        children: [
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.add),
+              title: Text('Add Property'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => PropertyListingsScreen()));
+              },
+            ),
+          ),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.bookmark),
+              title: Text('Booking System'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => BookingSystemScreen()));
+              },
+            ),
+          ),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.person),
+              title: Text('User Authentication'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => UserAuthenticationScreen()));
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+```
+=== FILE: lib/screens/user_authentication_screen.dart ===
+```dart
+import 'package:flutter/material.dart';
+
+class UserAuthenticationScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('User Authentication'),
+      ),
+      body: Column(
+        children: [
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.person),
+              title: Text('Sign Up'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => SignUpScreen()));
+              },
+            ),
+          ),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.person),
+              title: Text('Login'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => LoginScreen()));
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+```
+=== FILE: lib/screens/property_listings_screen.dart ===
+```dart
+import 'package:flutter/material.dart';
+
+class PropertyListingsScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Property Listings'),
+      ),
+      body: Column(
+        children: [
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.add),
+              title: Text('Add Property'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => AddPropertyScreen()));
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+```
+=== FILE: lib/screens/booking_system_screen.dart ===
+```dart
+import 'package:flutter/material.dart';
+
+class BookingSystemScreen extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Booking System'),
+      ),
+      body: Column(
+        children: [
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.bookmark),
+              title: Text('Instant Booking'),
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => InstantBookingScreen()));
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+```
+=== FILE: lib/app_routes.dart ===
+```dart
+import 'package:flutter/material.dart';
+
+class AppRoutes {
+  static const String home = '/home';
+  static const String featureList = '/feature-list';
+  static const String userAuthentication = '/user-authentication';
+  static const String propertyListings = '/property-listings';
+  static const String bookingSystem = '/booking-system';
+}
+```
+Note that this is just an example and you may need to adjust the code to fit your specific requirements. Additionally, you will need to add the necessary dependencies for each screen in the `pubspec.yaml` file.
